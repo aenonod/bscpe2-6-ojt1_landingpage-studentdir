@@ -9,7 +9,7 @@
 // =============================================
 const students = [
     {
-        name: "ADLAWAN, Justin Cholo Pamida",
+        name: "ADLAWAN, Justin Cholo Pomida",
         photo: "../assets/profile_pictures/ADLAWAN, Justin Cholo P.jpg",
         portfolio: "https://secchoo.github.io/OJT-Portfolio/"
     },
@@ -141,7 +141,7 @@ const students = [
     {
         name: "MAAÑO, Vince Anthony Nacario",
         photo: "../assets/profile_pictures/MAAÑO, Vince Anthony N - Vince Maaño.jpg",
-        portfolio: "https://github.com" //wala pa kay vince
+        portfolio: "https://n3ith4n.github.io/Maa-o-Portfolio/" 
     },
     {
         name: "MENDEZ, Mark Joseph Reyes",

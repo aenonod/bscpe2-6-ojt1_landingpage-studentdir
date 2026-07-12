@@ -55,7 +55,7 @@ const students = [
     },
     {
         name: "CLARO, Kirby Christian Coronel",
-        photo: "../assets/profile_pictures/claro_kirby_christian_c.jpg",
+        photo: "../assets/profile_pictures/Claro, Kirby Christian C - Claro Kirby Christian.jpg",
         portfolio: "https://kirbyclaro.github.io/ojt_portfolio/"
     },
     {
@@ -114,7 +114,7 @@ const students = [
         portfolio: "https://ojt-gold.vercel.app/#about"
     },
     {
-        name: "GELI, Jasper Matthieu Nocete",
+        name: "GELI, Jasper Mathieu Nocete",
         photo: "../assets/profile_pictures/GELI, Jasper Mathieu N - Jasper Mathieu Geli.jpg",
         portfolio: "https://jaspermathieugeli-ojt1-documents.vercel.app/"
     },
